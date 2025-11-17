@@ -1,0 +1,7 @@
+name:"MASUI"
+age:"24"
+name=input('inter your name':"   ")
+age=int(input('inter your age':"  "))
+print('your name is':"  ")
+print('your age is':"   ")
+    
